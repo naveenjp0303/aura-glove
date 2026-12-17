@@ -1,5 +1,11 @@
 # AURA Glove
 
+## Project and my contribution
+
+AURA-M was a team project at REVA University. My work on the broader project focused on the software, model training and performance, and integrating hand tracking on a Raspberry Pi. This repository contains our team’s browser demo, which can be explored without the physical glove.
+
+Naveen JP · [Original team repository](https://github.com/Vaibhav-2804/aura-glove)
+
 [**Explore the 3D website**](https://auraglove.hatchable.site/) · [**Launch Hand Studio**](https://auraglove.hatchable.site/#hand-studio) · [**Try Motion Lab**](https://auraglove.hatchable.site/#motion)
 
 AURA-M is a wearable robotics research concept from REVA University. This interactive demo lets you explore a virtual glove, control its joints with your hand and replay a movement. All interactions run in the browser. The demo does not connect to physical hardware.
